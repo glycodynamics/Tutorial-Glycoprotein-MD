@@ -255,12 +255,10 @@ the coordinates from the previous step and writing out a new restart file.
 export pmemd_bin="mpirun -np 12 pmemd.MPI"
 export amber_bin=pmemd.cuda
 
-
 #----exicution part----#
 NUM_OF_SOLUTE_RESIDUES=`tail -3 ../01.PREP/structure.pdb | head -1 | awk '{print $5}'`
 PEQUI_TOP=structure.parm7
 PEQUI_CRD=structure.rst7
-
 
 #--------- Exicution Part ------#
 cd equil01
@@ -633,10 +631,6 @@ loaded, use the following shortcut keys on your keyboard:
 3D implementation of the Symbol Nomenclature for Graphical Representation of
 Glycans. *Glycobiology*, **26**(8), 786–787.
 DOI: [10.1093/glycob/cww076](https://doi.org/10.1093/glycob/cww076)
-
-This workshop is supported by an Institutional Development Award (IDeA) from
-the National Institute of General Medical Sciences of the US National
-Institutes of Health under award number **P20GM130460**.
 
 ---
 
